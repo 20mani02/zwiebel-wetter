@@ -6,7 +6,7 @@
 name: Wetterdaten
 on:
   schedule:
-    - cron: "17 * * * *"   # jede Stunde um hh:17 UTC; GitHub startet oft einige Minuten spaeter
+    - cron: "7,37 * * * *"   # jede Stunde um hh:17 UTC; GitHub startet oft einige Minuten spaeter
   workflow_dispatch:       # von Hand starten: Actions > Wetterdaten > Run workflow
 permissions:
   contents: write
